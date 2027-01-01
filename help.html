@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz" data-page="help">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timelatch — Yordam / Help / Помощь</title>
+<meta name="description" content="Timelatch'ni o'rnatish, limit qo'yish, fokus, reklama bloki, sinf va jamoa uchun guruh. How to install and use Timelatch.">
+<link rel="canonical" href="https://levelupday.github.io/TimeLatch/help.html">
+<meta property="og:title" content="Timelatch — Help">
+<meta property="og:image" content="https://levelupday.github.io/TimeLatch/icons/share.png?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="icons/logo.svg">
+<script>(function () { var t = null; try { t = localStorage.getItem('fgTheme2'); } catch (e) {} document.documentElement.dataset.theme = t || 'light'; })();</script>
+<link rel="stylesheet" href="app.css">
+<style>
+.pv { max-width: 720px; font: 17px/1.6 'FG Text', system-ui, sans-serif; }
+.pv h1 { overflow-wrap: anywhere; font: 800 clamp(40px, 11vw, 56px)/1 'FG Display', 'Arial Narrow', sans-serif; margin: 24px 0 8px; } .pv h2 { font-size: 21px; margin: 32px 0 6px; }
+.pv ul { margin: 0; padding-left: 20px; } .pv li { margin: 6px 0; } .pv a { color: var(--accent); } .pv-u { margin: 0 0 20px; color: var(--text-muted); font-size: 15px; } .pv-i { font-size: 19px; }
+.hp-v { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; margin-top: 12px; border-radius: 10px; background: var(--band); }
+.hp-n { display: flex; flex-wrap: wrap; gap: 4px 20px; margin: 28px 0 0; padding: 14px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); } .hp-n a { min-height: 32px; display: inline-flex; align-items: center; font-weight: 600; }
+.pv section { scroll-margin-top: 16px; } .pv section h2 { font: 800 34px/1 'FG Display', 'Arial Narrow', sans-serif; margin: 44px 0 12px; } .pv ol { padding-left: 22px; margin: 0; } .pv p { margin: 10px 0; }
+.pv details { border-top: 1px solid var(--border); } .pv details:last-of-type { border-bottom: 1px solid var(--border); } .pv section > :not(details) + details { margin-top: 16px; } .pv summary { padding: 13px 0; font-weight: 700; cursor: pointer; } .pv details p { margin: 0 0 16px; }
+.hp-b { margin-top: 44px !important; } .pv a.btn { color: var(--on-accent); text-decoration: none; border-radius: 6px; }
+</style>
+</head>
+<body>
+<header class="top"><a class="top-brand" href="./"><img src="icons/logo.svg" alt="" width="32" height="32"><b>Timelatch</b></a>
+<div class="top-acts"><select id="lang" class="top-btn" aria-label="Til / Language / Язык"><option value="uz">UZ</option><option value="en">EN</option><option value="ru">RU</option></select></div></header>
+<main class="pv">
+<article lang="uz" data-l="uz">
+<h1>Yordam</h1>
+<p class="pv-i">O'rnatish, limit qo'yish va tez-tez uchraydigan savollar.</p>
+<h2 id="uz-video">1 daqiqada tanishuv</h2>
+<video class="hp-v" controls preload="none" playsinline width="1280" height="720" poster="video/intro-uz.jpg"><source src="video/intro-uz.mp4" type="video/mp4"><track kind="captions" srclang="uz" src="video/intro-uz.vtt" label="O‘zbekcha"></video>
+<nav class="hp-n" aria-label="Yordam"><a href="#uz-install">O'rnatish</a><a href="#uz-limit">Limitlar</a><a href="#uz-focus">Fokus</a><a href="#uz-ads">Reklama va Shorts</a><a href="#uz-group">Sinf va jamoa</a><a href="#uz-family">Farzand</a><a href="#uz-faq">Savollar</a></nav>
+<section id="uz-install">
+<h2>O'rnatish</h2>
+<ol><li>Bosh sahifadagi <a href="./#get">«Qurilmaga o'rnating»</a> qismidan faylni yuklab oling va oching.</li><li>Ochilgan oynada akkauntga kiring. Qurilma o'zi ulanadi.</li><li>Bir necha daqiqadan keyin «Bugun» sahifasida vaqt ko'rina boshlaydi.</li></ol>
+<details><summary>Windows «Kompyuteringiz himoyalandi» deyapti</summary><p>«Подробнее» (More info), keyin «Выполнить в любом случае» (Run anyway) ni bosing. Dastur hali pullik imzo sertifikatisiz tarqatiladi, shuning uchun Windows ogohlantiradi.</p></details>
+<details><summary>Mac dasturni ochmayapti</summary><p>System Settings → Privacy &amp; Security ni oching, pastdagi «Open Anyway» ni bosing. Bu bir marta kerak. Saytlarni ham bloklash uchun shu yerdagi Accessibility ro'yxatida Timelatch'ni yoqing.</p></details>
+<details><summary>Linux'da qanday o'rnataman?</summary><p>Ubuntu, Debian va Mint uchun .deb faylni yuklab, ikki marta bosing. Boshqa tizimlar uchun yuklab olish oynasida bitta buyruq bor.</p></details>
+<details><summary>Telefonda</summary><p>Android 9 va yangiroq kerak. Faylni telefonda oching. Telefon so'rasa, brauzerga ilova o'rnatish ruxsatini bering. Keyin ilova so'ragan ruxsatlarni yoqing. Ruxsat tugmasi kulrang bo'lsa: Sozlamalar → Ilovalar → Timelatch → yuqoridagi uch nuqta → «Cheklangan sozlamalarga ruxsat berish». Play Protect'ni o'chirish shart emas. Saytlar VPN ruxsati orqali yopiladi, shuning uchun boshqa VPN bilan birga ishlamaydi. Telefonda saytlar vaqti hisoblanmaydi, faqat ilovalar vaqti. iPhone uchun ilova yo'q.</p></details>
+<details><summary>Telefonda vidjet va fokus tugmasini qanday qo'shaman?</summary><p>Ilovada Sozlamalar → Qurilmalar → «Bosh ekran vidjetlari» ni oching va keraklisini qo'shing. Fokus vidjeti yoki tepa paneldagi tugma fokusni barcha qurilmalaringizda boshlaydi. To'xtatish faqat ilovada.</p></details>
+<details><summary>Telefonda Shorts va Reels'ni qanday yopaman?</summary><p>Bu ixtiyoriy. Ilovada Sozlamalar → Qurilmalar → «Shorts va Reels bloki» alohida kichkina ilovani yuklab beradi. Unga «Maxsus imkoniyatlar» ruxsati kerak, shuning uchun Play Protect uni to'sishi mumkin. Usiz ham Timelatch ishlayveradi.</p></details>
+<details><summary>Xiaomi, Redmi yoki POCO'da Timelatch o'chib qolyapti</summary><p>Bu telefonlar «hammasini tozalash» bosilganda fondagi ilovalarni yopadi. Ilovada Sozlamalar → Qurilmalar → «Telefon ruxsatlari» ni oching va uchtasini yoqing: «Avtomatik ishga tushish», «Tozalashdan himoya» va «Batareya cheklovisiz ishlash».</p></details>
+</section>
+<section id="uz-limit">
+<h2>Limitlar</h2>
+<p>«Limitlar» sahifasida «Qo'shish» ni bosing, ilova yoki saytni tanlang. Limit turlari:</p><ul><li><b>Kunlik:</b> masalan, YouTube'ga kuniga 30 daqiqa. Tugasa, ertagacha yopiladi.</li><li><b>Haftalik:</b> butun haftaga bitta umumiy vaqt.</li><li><b>Jadval:</b> masalan, 09:00 dan 18:00 gacha yopiq.</li><li><b>Ochilishlar soni:</b> kuniga necha marta ochish mumkin.</li><li><b>Doim yopiq:</b> umuman ochilmaydi.</li></ul><p>Kunlik limit hamma qurilmalaringizga bitta. Telefonda 20 daqiqa ketsa, kompyuterda qolgani kamayadi.</p>
+<details><summary>Limitni o'zim o'chirib yuboryapman</summary><p>Sozlamalar → Himoya bo'limida «Qat'iy rejim» ni yoqing: uni o'chirish 24 soat kutishni talab qiladi. Parol yoki do'st tasdig'ini ham qo'ysa bo'ladi.</p></details>
+</section>
+<section id="uz-focus">
+<h2>Fokus</h2>
+<p>«Bloklash» sahifasida vaqtni tanlab «Boshlash» ni bosing. Ro'yxatdagi ilova va saytlar shu vaqt tugaguncha yopiq turadi. Pomodoro, takrorlanadigan jadval va tinch fon ovozi ham shu yerda.</p><p>Do'stlar bilan birga ishlash uchun «Birga fokus» xonasini oching va havolasini yuboring.</p>
+</section>
+<section id="uz-ads">
+<h2>Reklama va Shorts</h2>
+<p>Reklama, YouTube Shorts va Instagram Reels'ni kompyuterda brauzer kengaytmasi yopadi. Uni bosh sahifadagi yuklab olish qismidan o'rnating, oynada har bir qadam rasm bilan ko'rsatilgan. Keyin «Bloklash» sahifasida keraklisini yoqing. Android'da kengaytma kerak emas.</p>
+<details><summary>Bir saytda reklama yopilmasin</summary><p>Reklama bo'limidagi ruxsat berilgan saytlar ro'yxatiga uni qo'shing.</p></details>
+</section>
+<section id="uz-group">
+<h2>Sinf va jamoa</h2>
+<p>Ustoz yoki rahbar guruh ochadi: akkaunt menyusi → «Guruh» → «Guruh ochish». Keyin kod yoki havolani a'zolarga yuboradi.</p><ul><li>«Boshlash» bosilsa, hammada ijtimoiy tarmoq, o'yin va ko'ngilochar narsalar bir daqiqa ichida yopiladi.</li><li>Doimiy limit ham qo'ysa bo'ladi, masalan dars soatlarida o'yinlar yopiq.</li><li>Guruh egasi a'zolarning umumiy ekran va fokus vaqtini ko'radi. Qaysi ilovalardan foydalanganini ko'rmaydi.</li><li>A'zo istalgan payt chiqa oladi, egasi buni ko'radi.</li></ul>
+</section>
+<section id="uz-family">
+<h2>Farzand kompyuteri</h2>
+<p>Akkaunt menyusi → «Farzand» → «Men ota-onaman». Chiqqan kodni farzandingiz o'z akkauntida kiritadi. Shundan keyin siz limit qo'yasiz va u qaysi ilovada qancha vaqt o'tkazganini ko'rasiz. Farzandingiz limitni o'zgartira olmaydi.</p>
+</section>
+<section id="uz-faq">
+<h2>Savollar</h2>
+
+<details><summary>Timelatch pullikmi?</summary><p>Yo'q. Hamma imkoniyat bepul, reklama yo'q.</p></details>
+<details><summary>Uxlaganimda ham vaqt hisoblanadimi?</summary><p>Yo'q. Ekran o'chsa, kompyuter uyquga ketsa yoki qopqoq yopilsa, hisob to'xtaydi.</p></details>
+<details><summary>Yangi versiyani qayta o'rnatishim kerakmi?</summary><p>Kompyuter dasturi o'zi yangilanadi. Brauzer kengaytmasi va Android ilovasini yangi faylni yuklab qayta o'rnatasiz.</p></details>
+<details><summary>Qanday ma'lumot yig'iladi?</summary><p>Ilova yoki sayt nomi va vaqti. To'liq manzil, yozganlaringiz va parollar yuborilmaydi. Batafsil: <a href="privacy.html">maxfiylik siyosati</a>.</p></details>
+<details><summary>Dasturni qanday o'chiraman?</summary><p>Windows: Sozlamalar → Ilovalar → Timelatch → O'chirish. Mac: Timelatch'ni Applications papkasidan savatga tashlang. Android: odatdagidek. Akkauntni o'chirish: akkaunt menyusi → «Akkaunt va ma'lumotlar».</p></details>
+<details><summary>Savolimga javob topmadim</summary><p>Akkauntga kiring va menyudan «Fikr yuborish» ni bosing. Javob shu saytda chiqadi.</p></details>
+</section>
+<p class="hp-b"><a class="btn primary" href="./">Saytga qaytish</a></p>
+</article>
+<article lang="en" data-l="en" hidden>
+<h1>Help</h1>
+<p class="pv-i">Installing, setting limits and common questions.</p>
+<h2 id="en-video">A one-minute tour</h2>
+<video class="hp-v" controls preload="none" playsinline width="1280" height="720" poster="video/intro-en.jpg"><source src="video/intro-en.mp4" type="video/mp4"><track kind="captions" srclang="en" src="video/intro-en.vtt" label="English"></video>
+<nav class="hp-n" aria-label="Help"><a href="#en-install">Install</a><a href="#en-limit">Limits</a><a href="#en-focus">Focus</a><a href="#en-ads">Ads and Shorts</a><a href="#en-group">Class or team</a><a href="#en-family">Your child</a><a href="#en-faq">Questions</a></nav>
+<section id="en-install">
+<h2>Install</h2>
+<ol><li>Download the file from <a href="./#get">“Install on your device”</a> on the home page and open it.</li><li>Sign in in the window that opens. The device connects by itself.</li><li>Your time starts to show on the Today page after a few minutes.</li></ol>
+<details><summary>Windows says “Windows protected your PC”</summary><p>Press “More info”, then “Run anyway”. The app is not signed with a paid certificate yet, so Windows shows a warning.</p></details>
+<details><summary>Mac won't open the app</summary><p>Go to System Settings → Privacy &amp; Security and press “Open Anyway” at the bottom. You do this once. To block sites as well, turn on Timelatch in the Accessibility list on the same page.</p></details>
+<details><summary>How do I install it on Linux?</summary><p>On Ubuntu, Debian and Mint, download the .deb file and double-click it. For other systems the download window has a single command.</p></details>
+<details><summary>On a phone</summary><p>You need Android 9 or newer. Open the file on the phone and let the browser install apps if asked. Then turn on the permissions the app asks for. If a permission is greyed out, go to Settings → Apps → Timelatch → the three dots at the top → “Allow restricted settings”. You don't need to turn off Play Protect. Websites are blocked through the VPN permission, so this doesn't work together with another VPN. On a phone, time is counted for apps but not for websites. There is no iPhone app.</p></details>
+<details><summary>How do I add widgets and the focus button on my phone?</summary><p>In the app, open Settings → Devices → “Home screen widgets” and add the ones you want. The focus widget and the quick settings button start focus on all your devices. You can stop it only in the app.</p></details>
+<details><summary>How do I block Shorts and Reels on my phone?</summary><p>This is optional. In the app, Settings → Devices → “Block Shorts and Reels” downloads a small separate app. It needs the Accessibility permission, so Play Protect may block it. Timelatch works without it.</p></details>
+<details><summary>Timelatch keeps closing on my Xiaomi, Redmi or POCO</summary><p>These phones close background apps when you press “Clear all”. In the app, open Settings → Devices → “Phone permissions” and turn on three things: “Autostart”, “Keep on after Clear all” and “No battery limits”.</p></details>
+</section>
+<section id="en-limit">
+<h2>Limits</h2>
+<p>On the Limits page press “Add” and pick an app or a site. The types are:</p><ul><li><b>Daily:</b> for example 30 minutes of YouTube a day. Then it closes until tomorrow.</li><li><b>Weekly:</b> one total for the whole week.</li><li><b>Schedule:</b> for example closed from 09:00 to 18:00.</li><li><b>Open count:</b> how many times a day you can open it.</li><li><b>Always closed:</b> never opens.</li></ul><p>A daily limit is shared by all your devices. If you use 20 minutes on the phone, that much less is left on the computer.</p>
+<details><summary>I keep turning my limits off</summary><p>Turn on Strict mode in Settings → Protection: switching it off takes 24 hours. You can also set a password or ask a friend to approve changes.</p></details>
+</section>
+<section id="en-focus">
+<h2>Focus</h2>
+<p>Pick a length on the Block page and press “Start”. The apps and sites on your list stay closed until it ends. Pomodoro, repeating schedules and quiet background sounds are on the same page.</p><p>To work with friends, open a “Focus together” room and send the link.</p>
+</section>
+<section id="en-ads">
+<h2>Ads and Shorts</h2>
+<p>On a computer the browser extension closes ads, YouTube Shorts and Instagram Reels. Install it from the download section on the home page, where every step has a picture. Then turn on what you need on the Block page. Android doesn't need the extension.</p>
+<details><summary>Allow ads on one site</summary><p>Add it to the list of allowed sites in the ads section.</p></details>
+</section>
+<section id="en-group">
+<h2>Class or team</h2>
+<p>A teacher or a team lead creates a group: account menu → “Group” → “Create a group”. Then they send the code or the link to the members.</p><ul><li>Pressing “Start” closes social media, games and entertainment for everyone within a minute.</li><li>You can also set permanent limits, such as games closed during school hours.</li><li>The group owner sees each member's total screen and focus time, but not which apps they use.</li><li>Members can leave at any time, and the owner sees that they left.</li></ul>
+</section>
+<section id="en-family">
+<h2>Your child's computer</h2>
+<p>Account menu → “Child” → “I'm a parent”. Your child enters the code in their own account. After that you set the limits and see how long they spend in each app. Your child can't change the limits.</p>
+</section>
+<section id="en-faq">
+<h2>Questions</h2>
+
+<details><summary>Does Timelatch cost anything?</summary><p>No. Every feature is free and there are no ads.</p></details>
+<details><summary>Is time counted while I sleep?</summary><p>No. Counting stops when the screen turns off, the computer sleeps or the lid is closed.</p></details>
+<details><summary>Do I have to reinstall it for updates?</summary><p>The computer app updates itself. For the browser extension and the Android app, download the new file and install it again.</p></details>
+<details><summary>What data is collected?</summary><p>The name of the app or site and the time. Full addresses, what you type and passwords are never sent. See the <a href="privacy.html">privacy policy</a>.</p></details>
+<details><summary>How do I remove it?</summary><p>Windows: Settings → Apps → Timelatch → Uninstall. Mac: move Timelatch from Applications to the Trash. Android: as any other app. To delete the account: account menu → “Account and data”.</p></details>
+<details><summary>My question isn't here</summary><p>Sign in and choose “Send feedback” in the menu. The reply appears on this site.</p></details>
+</section>
+<p class="hp-b"><a class="btn primary" href="./">Back to the site</a></p>
+</article>
+<article lang="ru" data-l="ru" hidden>
+<h1>Помощь</h1>
+<p class="pv-i">Установка, лимиты и частые вопросы.</p>
+<h2 id="ru-video">Знакомство за минуту</h2>
+<video class="hp-v" controls preload="none" playsinline width="1280" height="720" poster="video/intro-ru.jpg"><source src="video/intro-ru.mp4" type="video/mp4"><track kind="captions" srclang="ru" src="video/intro-ru.vtt" label="Русский"></video>
+<nav class="hp-n" aria-label="Помощь"><a href="#ru-install">Установка</a><a href="#ru-limit">Лимиты</a><a href="#ru-focus">Фокус</a><a href="#ru-ads">Реклама и Shorts</a><a href="#ru-group">Класс и команда</a><a href="#ru-family">Ребёнок</a><a href="#ru-faq">Вопросы</a></nav>
+<section id="ru-install">
+<h2>Установка</h2>
+<ol><li>Скачайте файл в разделе <a href="./#get">«Установите на устройство»</a> на главной странице и откройте его.</li><li>Войдите в аккаунт в открывшемся окне. Устройство подключится само.</li><li>Через несколько минут время появится на странице «Сегодня».</li></ol>
+<details><summary>Windows пишет «Система защитила ваш ПК»</summary><p>Нажмите «Подробнее», затем «Выполнить в любом случае». У программы пока нет платного сертификата подписи, поэтому Windows предупреждает.</p></details>
+<details><summary>Mac не открывает программу</summary><p>Откройте Системные настройки → Конфиденциальность и безопасность и нажмите внизу «Всё равно открыть». Это нужно один раз. Чтобы блокировать и сайты, включите Timelatch там же в списке «Универсальный доступ».</p></details>
+<details><summary>Как установить на Linux?</summary><p>Для Ubuntu, Debian и Mint скачайте файл .deb и дважды щёлкните по нему. Для других систем в окне загрузки есть одна команда.</p></details>
+<details><summary>На телефоне</summary><p>Нужен Android 9 или новее. Откройте файл на телефоне и, если он спросит, разрешите браузеру устанавливать приложения. Затем включите разрешения, которые попросит приложение. Если разрешение серое: Настройки → Приложения → Timelatch → три точки вверху → «Разрешить ограниченные настройки». Отключать Play Protect не нужно. Сайты блокируются через разрешение VPN, поэтому вместе с другим VPN это не работает. На телефоне считается время в приложениях, но не на сайтах. Для iPhone приложения нет.</p></details>
+<details><summary>Как добавить виджеты и кнопку «Фокус» на телефоне?</summary><p>В приложении откройте Настройки → Устройства → «Виджеты на главный экран» и добавьте нужные. Виджет «Фокус» и кнопка в шторке запускают фокус на всех ваших устройствах. Остановить его можно только в приложении.</p></details>
+<details><summary>Как закрыть Shorts и Reels на телефоне?</summary><p>Это необязательно. В приложении Настройки → Устройства → «Блокировка Shorts и Reels» скачивает отдельное маленькое приложение. Ему нужно разрешение «Специальные возможности», поэтому Play Protect может его заблокировать. Timelatch работает и без него.</p></details>
+<details><summary>На Xiaomi, Redmi или POCO Timelatch закрывается сам</summary><p>Эти телефоны закрывают фоновые приложения при нажатии «Очистить всё». В приложении откройте Настройки → Устройства → «Разрешения телефона» и включите три пункта: «Автозапуск», «Защита от „Очистить всё“» и «Без ограничений батареи».</p></details>
+</section>
+<section id="ru-limit">
+<h2>Лимиты</h2>
+<p>На странице «Лимиты» нажмите «Добавить» и выберите приложение или сайт. Виды лимитов:</p><ul><li><b>Дневной:</b> например, 30 минут YouTube в день. Потом он закроется до завтра.</li><li><b>Недельный:</b> общее время на всю неделю.</li><li><b>Расписание:</b> например, закрыто с 09:00 до 18:00.</li><li><b>Число открытий:</b> сколько раз в день можно открыть.</li><li><b>Всегда закрыто:</b> не открывается совсем.</li></ul><p>Дневной лимит общий для всех устройств. Если на телефоне ушло 20 минут, на компьютере останется меньше.</p>
+<details><summary>Я сам отключаю лимиты</summary><p>Включите «Строгий режим» в разделе Настройки → Защита: выключить его можно только через 24 часа. Можно также поставить пароль или попросить друга подтверждать изменения.</p></details>
+</section>
+<section id="ru-focus">
+<h2>Фокус</h2>
+<p>Выберите время на странице «Блокировка» и нажмите «Начать». Приложения и сайты из списка будут закрыты до конца. Там же есть помодоро, повторяющееся расписание и спокойные фоновые звуки.</p><p>Чтобы работать с друзьями, откройте комнату «Фокус вместе» и отправьте ссылку.</p>
+</section>
+<section id="ru-ads">
+<h2>Реклама и Shorts</h2>
+<p>На компьютере рекламу, YouTube Shorts и Instagram Reels закрывает расширение браузера. Установите его в разделе загрузок на главной странице: каждый шаг показан на картинке. Затем включите нужное на странице «Блокировка». На Android расширение не нужно.</p>
+<details><summary>Разрешить рекламу на одном сайте</summary><p>Добавьте его в список разрешённых сайтов в разделе рекламы.</p></details>
+</section>
+<section id="ru-group">
+<h2>Класс и команда</h2>
+<p>Учитель или руководитель создаёт группу: меню аккаунта → «Группа» → «Создать группу». Затем отправляет участникам код или ссылку.</p><ul><li>После нажатия «Начать» у всех в течение минуты закрываются соцсети, игры и развлечения.</li><li>Можно поставить и постоянные лимиты, например игры закрыты во время уроков.</li><li>Владелец группы видит общее экранное время и время фокуса участников, но не то, какими приложениями они пользуются.</li><li>Участник может выйти в любой момент, владелец это увидит.</li></ul>
+</section>
+<section id="ru-family">
+<h2>Компьютер ребёнка</h2>
+<p>Меню аккаунта → «Ребёнок» → «Я родитель». Ребёнок вводит код в своём аккаунте. После этого вы ставите лимиты и видите, сколько времени он проводит в каждом приложении. Изменить лимиты ребёнок не сможет.</p>
+</section>
+<section id="ru-faq">
+<h2>Вопросы</h2>
+
+<details><summary>Timelatch платный?</summary><p>Нет. Все функции бесплатны, рекламы нет.</p></details>
+<details><summary>Считается ли время, пока я сплю?</summary><p>Нет. Учёт останавливается, когда гаснет экран, компьютер засыпает или закрыта крышка.</p></details>
+<details><summary>Нужно ли переустанавливать при обновлении?</summary><p>Программа на компьютере обновляется сама. Для расширения браузера и приложения Android скачайте новый файл и установите его снова.</p></details>
+<details><summary>Какие данные собираются?</summary><p>Название приложения или сайта и время. Полные адреса, введённый текст и пароли не отправляются. Подробнее: <a href="privacy.html">политика конфиденциальности</a>.</p></details>
+<details><summary>Как удалить программу?</summary><p>Windows: Параметры → Приложения → Timelatch → Удалить. Mac: перенесите Timelatch из Applications в Корзину. Android: как обычно. Удалить аккаунт: меню аккаунта → «Аккаунт и данные».</p></details>
+<details><summary>Я не нашёл ответ</summary><p>Войдите и выберите в меню «Отправить отзыв». Ответ появится на этом сайте.</p></details>
+</section>
+<p class="hp-b"><a class="btn primary" href="./">Вернуться на сайт</a></p>
+</article>
+</main>
+<script>
+(function () {
+  var s = document.getElementById('lang'), q = (/[?&]l=(uz|en|ru)/.exec(location.search) || [])[1], l = q;
+  try { l = l || localStorage.getItem('fgLang'); } catch (e) {}
+  if (!/^(uz|en|ru)$/.test(l || '')) l = /^(en|ru)/.test(navigator.language) ? navigator.language.slice(0, 2) : /^uz/.test(navigator.language) ? 'uz' : 'en';
+  function set(v) { s.value = v; document.documentElement.lang = v; document.querySelectorAll('[data-l]').forEach(function (a) { a.hidden = a.dataset.l !== v; }); }
+  s.onchange = function () { set(s.value); try { localStorage.setItem('fgLang', s.value); } catch (e) {} };
+  set(l);
+})();
+</script>
+<script src="hit.js"></script>
+</body>
+</html>

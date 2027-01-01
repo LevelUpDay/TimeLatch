@@ -1,0 +1,24 @@
+{
+  "version": "0.13.1",
+  "sha256": "69be44ea62dcc041005cc49984176388a85ab7918b0072505cddf326a266a28e",
+  "url": "https://levelupday.github.io/TimeLatch/downloads/FocusGate.exe",
+  "notes": "Sayt manzili yangilandi: levelupday.github.io/TimeLatch",
+  "ext": "0.13.1",
+  "linux": {
+    "amd64": {
+      "version": "0.13.1",
+      "sha256": "dc2167b6c60a2e4f7548e22cfc43f1cf601e6e65f2ab5443a5b2401a577dda74",
+      "url": "https://levelupday.github.io/TimeLatch/downloads/focusgate-linux-amd64"
+    },
+    "arm64": {
+      "version": "0.13.1",
+      "sha256": "5ba61a01ae0847e41b590769df856d593eb39fbccf35cf6ce475a659f13458a2",
+      "url": "https://levelupday.github.io/TimeLatch/downloads/focusgate-linux-arm64"
+    }
+  },
+  "mac": {
+    "version": "0.13.1",
+    "sha256": "a7de79e04fc070d648844a10f8b846a4b67765e970893c92815d41ad1ac041a4",
+    "url": "https://levelupday.github.io/TimeLatch/downloads/FocusGate-mac.zip"
+  }
+}

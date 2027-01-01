@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timelatch — app and site blocker</title>
+<meta name="description" content="Timelatch blocks distracting apps and sites, sets daily limits and measures screen time. Free for Windows, Mac, Linux, Android and browsers.">
+<link rel="canonical" href="https://levelupday.github.io/TimeLatch/">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:title" content="Timelatch: distractions stay closed while you work">
+<meta property="og:description" content="Block distracting apps and sites, set daily limits and see your screen time. Free.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://levelupday.github.io/TimeLatch/">
+<meta property="og:site_name" content="Timelatch">
+<meta property="og:image" content="https://levelupday.github.io/TimeLatch/icons/share.png?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Timelatch: distractions stay closed while you work">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Timelatch","url":"https://levelupday.github.io/TimeLatch/","image":"https://levelupday.github.io/TimeLatch/icons/share.png","applicationCategory":"UtilitiesApplication","operatingSystem":"Windows, macOS, Linux, Android","description":"Blocks distracting apps and sites, sets daily limits and measures screen time.","inLanguage":["uz","en","ru"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="icons/logo.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<script>
+/* Mavzu sahifa chizilishidan oldin qo'yiladi — oq/qora "chaqnash" bo'lmasin */
+(function () { var t = null; try { t = localStorage.getItem('fgTheme2'); } catch (e) {}
+  /* Tanlanmagan bo'lsa: telefon qorong'i rejimda (yoki sahifani o'zi majburan qoraytirayotgan) bo'lsa, o'zimizning qorong'i mavzu */
+  if (!t && window.TLNative) try { if (JSON.parse(TLNative.info()).night) t = 'dark'; } catch (e) {}
+  if (!t) try { var d = document.createElement('div'); d.style.cssText = 'display:none;background-color:canvas;color-scheme:light'; document.documentElement.appendChild(d);
+    if (getComputedStyle(d).backgroundColor !== 'rgb(255, 255, 255)') t = 'dark'; d.remove(); } catch (e) {}
+  if (!t) t = 'light';
+  document.documentElement.dataset.theme = t; })();
+</script>
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="focusgate.css">
+</head>
+<body>
+<header class="top">
+  <a class="top-brand" href="./"><img src="icons/logo.svg" alt="" width="32" height="32"><b>Timelatch</b></a>
+  <b id="ptitle"></b>
+  <div class="top-acts">
+    <button type="button" id="psearch" class="top-btn top-ic" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <select id="lang" class="top-btn" aria-label="Til / Language / Язык">
+      <option value="uz">UZ</option><option value="en">EN</option><option value="ru">RU</option>
+    </select>
+    <button type="button" id="theme" class="top-btn top-ic"></button>
+    <button type="button" id="tipb" class="top-btn top-tip" data-fgg="tip" data-fgg-tip hidden></button>
+    <button type="button" id="account" class="top-btn top-acc" hidden></button>
+  </div>
+</header>
+<main>
+  <section id="landing" class="fg-scope" hidden></section>
+  <div id="notices" role="status" hidden></div>
+  <div id="view-blocker" hidden></div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;text-align:center">Timelatch uchun JavaScript kerak.</p></noscript>
+
+<script src="vendor/Sortable-1.15.0.min.js"></script>
+<script src="vendor/supabase-2.117.2.js"></script>
+<script src="fg-icons.js"></script>
+<script src="ui-icons.js"></script>
+<script src="app.js"></script>
+<script src="desk.js"></script>
+<script src="land.js"></script>
+<script src="plus.js"></script>
+<script src="grow.js"></script>
+<script src="lud.js"></script>
+<script src="more.js"></script>
+<script src="exe.js"></script>
+<script src="earn-calc.js"></script>
+<script src="earn.js"></script>
+<script src="focusgate.js"></script>
+<script>FGApp.boot();</script>
+<script src="hit.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Timelatch</title>
+<link rel="icon" type="image/svg+xml" href="icons/logo.svg">
+<script>(function () { var t = null; try { t = localStorage.getItem('fgTheme2'); } catch (e) {} document.documentElement.dataset.theme = t || 'light'; })();</script>
+<link rel="stylesheet" href="app.css">
+<style>.ml { max-width: 560px; padding-top: 12vh; font: 18px/1.5 'FG Text', system-ui, sans-serif; } .ml h1 { margin: 0 0 12px; font: 800 56px/.95 'FG Display', 'Arial Narrow', sans-serif; } .ml p { margin: 0 0 22px; color: var(--text-muted); } .ml .btn { border-radius: 6px; text-decoration: none; }</style>
+</head>
+<body>
+<header class="top"><a class="top-brand" href="./"><img src="icons/logo.svg" alt="" width="32" height="32"><b>Timelatch</b></a></header>
+<main class="ml"><h1 id="h"></h1><p id="p" role="status"></p><button type="button" class="btn primary" id="b"></button> <a class="btn" id="s" href="./" hidden></a></main>
+<script>
+/* Emaildagi havolalar: ?t=belgi&a=ok (tasdiqlash) | off (o'chirish). Tugma bosilgandagina ishlaydi: pochta dasturlari havolani o'zi ochib ko'radi */
+(function () {
+  var q = new URLSearchParams(location.search), t = q.get('t') || '', off = q.get('a') === 'off', l = /^(uz|en|ru)$/.test(q.get('l') || '') ? q.get('l') : 'uz', $ = function (i) { return document.getElementById(i); };
+  var L = function (uz, en, ru) { return l === 'ru' ? ru : l === 'en' ? en : uz; };
+  document.documentElement.lang = l; history.replaceState(null, '', location.pathname);
+  $('h').textContent = off ? L('Haftalik xat kerak emasmi?', 'Stop the weekly email?', 'Отключить недельное письмо?') : L('Haftalik hisobotni yoqasizmi?', 'Turn on the weekly report?', 'Включить недельный отчёт?');
+  $('p').textContent = off ? L('Akkauntingiz va limitlaringiz o\'zgarmaydi.', 'Your account and limits stay as they are.', 'Ваш аккаунт и лимиты не изменятся.') : L('Har yakshanba shu emailga ekran vaqtingiz haqida qisqa xat keladi.', 'Every Sunday this address gets a short email about your screen time.', 'Каждое воскресенье на этот адрес придёт короткое письмо о вашем экранном времени.');
+  $('b').textContent = off ? L('O\'chirish', 'Stop emails', 'Отключить') : L('Yoqish', 'Turn on', 'Включить'); $('s').textContent = L('Saytga o\'tish', 'Go to the site', 'Перейти на сайт');
+  function end(h, p) { $('h').textContent = h; $('p').textContent = p; $('b').hidden = true; $('s').hidden = false; }
+  function bad() { end(L('Havola eskirgan', 'This link has expired', 'Ссылка устарела'), L('Haftalik hisobotni saytdagi Sozlamalarda yoqish yoki o\'chirish mumkin.', 'You can turn the weekly report on or off in Settings on the site.', 'Недельный отчёт можно включить или отключить в настройках на сайте.')); }
+  if (!/^[0-9a-f]{36}$/.test(t)) return bad();
+  $('b').onclick = function () {
+    var b = this; b.disabled = true;
+    fetch('https://fhfffabubxoqfwerawom.supabase.co/rest/v1/rpc/fg_mail_link', { method: 'POST', headers: { apikey: 'sb_publishable_Sr17nbfJeG2uhaKpT1AtOw_-w-3bnm6', 'Content-Type': 'application/json' }, body: JSON.stringify({ p_token: t, p_do: off ? 'off' : 'ok' }) })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (r) { if (r === 'bad') bad(); else end(off ? L('O\'chirildi', 'Stopped', 'Отключено') : L('Yoqildi', 'Turned on', 'Включено'), off ? L('Endi haftalik xat kelmaydi.', 'You won\'t get the weekly email any more.', 'Недельные письма больше не придут.') : L('Birinchi hisobot shu yakshanba keladi.', 'Your first report arrives this Sunday.', 'Первый отчёт придёт в это воскресенье.')); })
+      .catch(function () { b.disabled = false; $('p').textContent = L('Internet bilan muammo. Qayta bosing.', 'Connection problem. Press again.', 'Проблема со связью. Нажмите ещё раз.'); });
+  };
+})();
+</script>
+</body>
+</html>

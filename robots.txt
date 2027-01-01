@@ -1,0 +1,9 @@
+# Qidiruv tizimlari robots.txt ni faqat domen ildizidan o'qiydi: o'z domeniga o'tganda ishlay boshlaydi
+User-agent: *
+Disallow: /admin.html
+Disallow: /mail.html
+Disallow: /desk.html
+Disallow: /stop.html
+Allow: /
+
+Sitemap: https://levelupday.github.io/TimeLatch/sitemap.xml

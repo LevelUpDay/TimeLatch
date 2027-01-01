@@ -1,0 +1,11 @@
+Copyright (c) 2026 LevelUpDay. All rights reserved.
+
+You may use the website and download the official apps for free.
+Without written permission from the author you may not copy, modify, redistribute or sell
+the website, the apps, their code, design or images.
+
+Third-party parts keep their own licenses, and these terms do not limit the rights those licenses give you:
+- ad-blocking lists and scripts (ads/, downloads/ads.txt and the ads/ folder inside the browser extension)
+  are built from AdGuard filters and libraries: GPL-3.0, see ads/LICENSE;
+- fonts/ - SIL Open Font License, see fonts/OFL.txt;
+- vendor/ - the libraries' own licenses.
